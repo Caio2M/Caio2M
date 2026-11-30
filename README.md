@@ -3,8 +3,8 @@
 **SAP BTP Developer** no time de inovação da **Accenture Brasil**, com background **full-stack** (React, Node/NestJS, Next.js) e foco em **IA generativa** aplicada ao ecossistema SAP.
 
 - 🔧 Hoje: apps SAPUI5/Fiori, SAP CAP, ABAP Cloud (RAP) e agentes de IA integrados ao SAP via **MCP**
-- 🚀 Antes: 3+ anos entregando produtos full-stack, de apps mobile offline-first a portais usados por centenas de pessoas
-- 🎓 Engenharia de Software (Estácio)
+- 🚀 Antes: 3+ anos entregando produtos full-stack e SAP BTP, de apps mobile offline-first com SAP MDK + CAP a portais usados por centenas de pessoas
+- 🎓 Engenharia de Software
 
 ### 🏅 Certificações SAP
 SAP Certified — Backend Developer (CAP) · Fiori Application Developer · Generative AI Developer · SAP Build Developer · Integration Developer
