@@ -17,6 +17,3 @@ SAP Certified — Backend Developer (CAP) · Fiori Application Developer · Gene
 
 ### 📫 Contato
 [LinkedIn](https://www.linkedin.com/in/caio-marinho-melo) · caiomarinhomelo05@gmail.com
-
----
-<sub>🇺🇸 SAP BTP Developer at Accenture Brazil · Full-stack background · Building GenAI agents for the SAP ecosystem.</sub>
